@@ -11,22 +11,23 @@
 - Ferry  : Harga Game, Platform  
 
 ## JobDesk
+- Wiki : Ferry
 - Home : Ferry
 - Modal : Vian
 - Navbar : Ferry
-- Footer :   
+- Footer : Nopal
 - Banner : Albert
 - Login Page : Albert
-- Data Game : 
+- Data Game : Ruben
 - Cart : Vian
 - Library : Vian
 - Wishlist : Vian
 - Contact US : Albert
 - Filter Game : Ferry
-- Deploy :
-- Pencarian Game : 
-- Akun Pengguna : 
-- Alerts : 
+- Deploy : Ruben
+- Pencarian Game : Nopal
+- Akun Pengguna : Nopal
+- Alerts : Ruben
 - Error Handling : Semua Bantu
 - Style Website : Semua Bantu
 - Rating System (Under Construction)
