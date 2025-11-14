@@ -1,4 +1,4 @@
-## Team :
+## Team
 - Project Manager : Vian  
 - Front-End Dev   : Ruben, Ferry, Nopal, Albert, Vian  
 - Back-End Dev    : itungannya ga ada sih soalnya make sistem data statis  
