@@ -18,7 +18,7 @@
 - Footer : Nopal
 - Banner : Albert
 - Login Page : Albert
-- Data Game : Ruben
+- Data Game : Nopal
 - Cart : Vian
 - Library : Vian
 - Wishlist : Vian
@@ -26,7 +26,7 @@
 - Filter Game : Ferry
 - Deploy : Ruben
 - Pencarian Game : Nopal
-- Akun Pengguna : Nopal
+- Akun Pengguna : Ruben
 - Alerts : Ruben
 - Error Handling : Semua Bantu
 - Style Website : Semua Bantu
