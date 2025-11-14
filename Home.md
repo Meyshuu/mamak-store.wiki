@@ -4,7 +4,7 @@
 Mamak-Store adalah website sederhana menggunakan Node.js (server.js) untuk menyajikan file statis dari folder public/. Semua frontend menggunakan HTML, CSS, dan JavaScript murni, tanpa framework.  
 
 Repository: [Repo Github](https://github.com/Meyshuu/mamak-store?utm_source=chatgpt.com)  
-Website :[Website Preview](mamak-store.vercel.app)
+Website : [Website Preview](mamak-store.vercel.app)
 
 ### Karakteristik:
 - Node.js untuk server statis.
